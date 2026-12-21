@@ -1,6 +1,7 @@
 {
   "apps": [
     {
+      "id": "buchregal",
       "name": "BuchRegal",
       "packageName": "com.aistudio.buchregal.krmvqp",
       "versionName": "2.0.0",
@@ -9,6 +10,7 @@
       "description": "Eigene Android-App (BuchRegal)"
     },
     {
+      "id": "panama-limited",
       "name": "Panama Limited",
       "packageName": "com.aistudio.panamalimited.kxmqvp",
       "versionName": "1.0",
@@ -17,6 +19,7 @@
       "description": "Eigene Android-App (Panama Limited)"
     },
     {
+      "id": "schlappenapp",
       "name": "Schlappenapp",
       "packageName": "com.aistudio.schlappenapp.rkwmpx",
       "versionName": "1.0",
@@ -25,6 +28,7 @@
       "description": "Eigene Android-App (Schlappenapp)"
     },
     {
+      "id": "harlens-academy",
       "name": "Harlen's Academy",
       "packageName": "com.aistudio.harlensacademy.nola26",
       "versionName": "1.0",
