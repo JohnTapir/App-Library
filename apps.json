@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "id": "meine-erste-app",
+      "name": "Schlappenapp",
+      "packageName": "com.example.schlappenapp",
+      "latestVersionCode": 1,
+      "versionName": "1.0.0",
+      "apkUrl": "HIER_DEIN_APK_LINK",
+      "iconUrl": "",
+      "changelog": "Erste Testversion."
+    }
+  ]
+}
