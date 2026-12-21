@@ -8,7 +8,7 @@
       "versionName": "1.1.3",
       "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/apk-downloader-v1.1.3/apk-downloader-v1.1.3.apk",
       "iconUrl": null,
-      "changelog": "Selbst-Update und fehlertolerantes Laden der apps.json"
+      "changelog": "Automatischer Release-Build und Selbst-Update"
     },
     {
       "id": "buchregal",
