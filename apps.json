@@ -44,9 +44,9 @@
       "id": "harlens-academy",
       "name": "Harlen's Academy",
       "packageName": "com.aistudio.harlensacademy.nola26",
-      "latestVersionCode": 1,
-      "versionName": "1.0",
-      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/Harlens-Club2-v2026.12.21-1909/Harlens-Club2.apk",
+      "latestVersionCode": 7,
+      "versionName": "1.0.7",
+      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/Harlens-Club2-v1.0.7/Harlens-Club2.apk",
       "iconUrl": null,
       "changelog": "Eigene Android-App (Harlen's Academy)"
     }
