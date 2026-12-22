@@ -14,9 +14,9 @@
       "id": "buchregal",
       "name": "BuchRegal",
       "packageName": "com.aistudio.buchregal.krmvqp",
-      "latestVersionCode": 2,
-      "versionName": "2.0.0",
-      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/BuchRegal-v2026.12.21-0757/BuchRegal.apk",
+      "latestVersionCode": 6,
+      "versionName": "2.0.2",
+      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/BuchRegal-v2.0.2-6-r4/BuchRegal.apk",
       "iconUrl": null,
       "changelog": "Eigene Android-App (BuchRegal)"
     },
