@@ -34,9 +34,9 @@
       "id": "schlappenapp",
       "name": "Schlappenapp",
       "packageName": "com.aistudio.schlappenapp.rkwmpx",
-      "latestVersionCode": 1,
-      "versionName": "1.0",
-      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/DIENSTPLAN-APP-v2026.12.21-1923/DIENSTPLAN-APP.apk",
+      "latestVersionCode": 2,
+      "versionName": "1.1",
+      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/schlappenapp-v1.1-b15/Schlappenapp.apk",
       "iconUrl": null,
       "changelog": "Eigene Android-App (Schlappenapp)"
     },
