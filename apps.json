@@ -4,9 +4,9 @@
       "id": "apk-downloader",
       "name": "Direct APK Downloader",
       "packageName": "com.aistudio.apkdownloader.mkrvqz",
-      "latestVersionCode": 17,
-      "versionName": "1.1.17",
-      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/apk-downloader-v1.1.17/apk-downloader-v1.1.17.apk",
+      "latestVersionCode": 18,
+      "versionName": "1.1.18",
+      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/apk-downloader-v1.1.18/apk-downloader-v1.1.18.apk",
       "iconUrl": null,
       "changelog": "Automatischer Release-Build und Selbst-Update"
     },
