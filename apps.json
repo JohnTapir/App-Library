@@ -4,9 +4,9 @@
       "id": "apk-downloader",
       "name": "Direct APK Downloader",
       "packageName": "com.aistudio.apkdownloader.mkrvqz",
-      "latestVersionCode": 22,
-      "versionName": "1.1.22",
-      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/apk-downloader-v1.1.22/apk-downloader-v1.1.22.apk",
+      "latestVersionCode": 24,
+      "versionName": "1.1.24",
+      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/apk-downloader-v1.1.24/apk-downloader-v1.1.24.apk",
       "iconUrl": null,
       "changelog": "Automatischer Release-Build und Selbst-Update"
     },
@@ -50,15 +50,15 @@
       "iconUrl": null,
       "changelog": "Eigene Android-App (Harlen's Academy)"
     },
- {
-  "id": "schulhub",
-  "name": "Schulhub",
-  "packageName": "com.aistudio.schulhub.dev",
-  "latestVersionCode": 0,
-  "versionName": "DEV",
-  "apkUrl": "",
-  "iconUrl": null,
-  "changelog": "In Entwicklung – bald verfügbar"
-}
+    {
+      "id": "schulhub",
+      "name": "Schulhub",
+      "packageName": "com.aistudio.schulhub.dev",
+      "latestVersionCode": 0,
+      "versionName": "DEV",
+      "apkUrl": "",
+      "iconUrl": null,
+      "changelog": "In Entwicklung – bald verfügbar"
+    }
   ]
 }
