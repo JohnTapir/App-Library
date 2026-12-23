@@ -49,6 +49,16 @@
       "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/Harlens-Club2-v1.1.0/Harlens-Club2.apk",
       "iconUrl": null,
       "changelog": "Eigene Android-App (Harlen's Academy)"
-    }
+    },
+ {
+  "id": "schulhub",
+  "name": "Schulhub",
+  "packageName": "com.aistudio.schulhub.dev",
+  "latestVersionCode": 0,
+  "versionName": "DEV",
+  "apkUrl": "",
+  "iconUrl": null,
+  "changelog": "In Entwicklung – bald verfügbar"
+}
   ]
 }
