@@ -59,6 +59,16 @@
       "apkUrl": "",
       "iconUrl": null,
       "changelog": "In Entwicklung – bald verfügbar"
-    }
+    },
+    {
+   "id": "schulhub",
+  "name": "SchulHub",
+  "packageName": "com.johntapir.schulhub",
+  "latestVersionCode": 1,
+  "latestVersionName": "0.1.0",
+  "apkUrl": "https://github.com/JohnTapir/SchulHub/releases/download/v0.1.0/SchulHub-v0.1.0.apk",
+  "description": "Bündelt Stundenpläne, Ausfälle/Vertretungen und Hausaufgaben aus WebUntis Mobile per Notification-Listener und KI-Screenshot-Scan.",
+  "changelog": "Erstes Arbeitsgerüst: Dual-Pipeline (NotificationListener + AccessibilityService), Room-Datenbank, Galerie-Testmodus und Swipe-Schleife für ältere KWs."
+}
   ]
 }
