@@ -50,7 +50,7 @@
       "iconUrl": null,
       "changelog": "Eigene Android-App (Harlen's Academy)"
     },
-   {
+    {
       "id": "schulhub",
       "name": "SchulHub",
       "packageName": "com.johntapir.schulhub",
@@ -60,6 +60,5 @@
       "iconUrl": null,
       "changelog": "Release v0.3.0"
     }
-}
   ]
 }
