@@ -51,14 +51,15 @@
       "changelog": "Eigene Android-App (Harlen's Academy)"
     },
    {
-  "id": "schulhub",
-  "name": "SchulHub",
-  "packageName": "com.johntapir.schulhub",
-  "latestVersionCode": 3,
-  "versionName": "0.3.0",
-  "apkUrl": "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/schulhub-v0.3.0/SchulHub-v0.3.0.2.apk"
-  "iconUrl": null,
-  "changelog": "Release v0.3.0"
+      "id": "schulhub",
+      "name": "SchulHub",
+      "packageName": "com.johntapir.schulhub",
+      "latestVersionCode": 3,
+      "versionName": "0.3.0",
+      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/schulhub-v0.3.0/SchulHub-v0.3.0.2.apk",
+      "iconUrl": null,
+      "changelog": "Release v0.3.0"
+    }
 }
   ]
 }
