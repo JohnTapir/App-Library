@@ -61,13 +61,14 @@
       "changelog": "Release v0.3.0"
     },
     {
-  "name": "ModMastery",
-  "packageName": "com.johntapir.modmastery",
-  "latestVersionName": "1.0.0",
-  "latestVersionCode": 1,
-  "releaseTag": "modmastery-v1.0.0",
-  "downloadUrl": "https://github.com/JohnTapir/App-Library/releases/download/modmastery-v1.0.0/ModMastery-v1.0.0.apk",
-  "description": "Warframe Build Optimizer – 1923 Noir Edition"
-}
+      "id": "modmastery",
+      "name": "ModMastery",
+      "packageName": "com.johntapir.modmastery",
+      "latestVersionCode": 1,
+      "versionName": "1.0.0",
+      "apkUrl": "https://github.com/JohnTapir/App-Library/releases/download/modmastery-v1.0.0/ModMastery-v1.0.0.apk",
+      "iconUrl": null,
+      "changelog": "Warframe Build Optimizer – 1923 Noir Edition"
+    }
   ]
 }
